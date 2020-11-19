@@ -2,18 +2,18 @@
 
 ### Wrong approaches
 1. Pick the shortest intervals
-> i. pick shortest
-> ii. cross off all overlaps
+> i. pick shortest\
+> ii. cross off all overlaps\
 > iii. pick the next shortest  
 
 2. Pick the intervals with lowest overlap.
-> i. pick least overlap
-> ii. cross off overlaps
+> i. pick least overlap\
+> ii. cross off overlaps\
 > iii. pick the next least overlap
 
 3. pick earliest intervals
-> i. pick earliest
-> ii. cross off all overlaps
+> i. pick earliest\
+> ii. cross off all overlaps\
 > iii. pick next earliest
 
 ### Correct approaches
